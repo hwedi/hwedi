@@ -1,10 +1,23 @@
-### Hi there
+# Mohamed Hwedi
 
-- 🔭 I’m currently working on some side projects
-- 🌱 I’m currently learning Vue.js
-- 🤔 I’m looking for help with AWS hosting configuration 😩
-- 💬 Ask me about Web Development-related topics
-- 📫 How to reach me: email on the left column
+Pure mathematics and statistics educator in Tripoli, Libya. I build software.
 
+## Selected work
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=hwedi&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
+### [Transformer Health Check](https://transformer.stochos.dev)
+
+A web app that reads a power transformer's dissolved gas readings (H2, CO, C2H4, C2H2) and estimates the likely fault, the remaining life in days, and how confident the models are. Built with team STOCHOS as part of the Samsung Innovation Campus AI course. [Code](https://github.com/hwedi/transformer-app)
+
+### [STOCHOS team site](https://stochos.dev)
+
+The site for our team: who we are, what we built and the results. Plain HTML, CSS and JavaScript. [Code](https://github.com/hwedi/stochos-site)
+
+### [Literacy Support and Evaluation Tool](http://hwedi.me/tier-2-trackers/)
+
+A web tool for literacy support and evaluation that produces student reports. [Code](https://github.com/hwedi/tier-2-trackers)
+
+## Elsewhere
+
+- Portfolio: [hwedi.me](https://hwedi.me)
+- Email: mohamed.j.hwedi@gmail.com
+- Involved with the Global Shapers Community, Tripoli Hub
