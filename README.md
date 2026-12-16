@@ -16,7 +16,6 @@ I teach mathematics and statistics, and I build complete web applications, from 
 |---|---|
 | [**Transformer Health Check**](https://transformer.stochos.dev) | A machine-learning web app built with team STOCHOS. It reads dissolved gas readings from power transformers, names the likely fault and estimates remaining service life. [Code](https://github.com/hwedi/transformer-app) |
 | [**STOCHOS team site**](https://stochos.dev) | The site for our team: people, projects and results. [Code](https://github.com/hwedi/stochos-site) |
-| **Tafani website** | An Arabic, right-to-left website for a Libyan provider of e-vouchers, e-payment and IT services, with a branch list and a map. |
 | **Literacy assessment tool** | A single-page tool for a school's literacy support team. Teachers record reading scores and print reports. |
 
 ## Tools
